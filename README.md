@@ -100,6 +100,6 @@ I work on faster voice responses, reliable playback and ordering, grounded AI an
 
 ## Let's Build Something Useful
 
-Email me at [renielgalang.py@gmail.com](mailto:renielgalang.py@gmail.com), connect on [LinkedIn](https://www.linkedin.com/in/reniel-galang-tech-engr), or message me on [WhatsApp](https://wa.me/639925152549) or Viber at **+(63) 992-515-2549**.
+Email me at [renielgalang.py@gmail.com](mailto:renielgalang.py@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/reniel-galang-tech-engr). WhatsApp / Viber: **[(+63) 992-515-2549](https://wa.me/639925152549)** · Mobile: [(+63) 975-968-4069](tel:+639759684069).
 
-![Custom software built for your business. Email renielgalang.py@gmail.com or message on Viber or WhatsApp at +639925152549. Contact links are above.](assets/contact.svg)
+![Custom software built for your business. Email renielgalang.py@gmail.com. WhatsApp / Viber: (+63) 992-515-2549. Mobile: (+63) 975-968-4069. Contact links are above.](assets/contact.svg)

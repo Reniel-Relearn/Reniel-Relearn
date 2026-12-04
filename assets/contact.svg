@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="contact-title contact-description">
   <title id="contact-title">Custom software built for your business</title>
-  <desc id="contact-description">Custom software for your business. Let's turn your problems and challenges into secure, practical, and easy-to-use software solutions. Email renielgalang.py@gmail.com. Phone: (+63) 992-515-2549. LinkedIn: linkedin.com/in/reniel-galang-tech-engr. Clickable contact links are provided in the surrounding README text.</desc>
+  <desc id="contact-description">Custom software for your business. Let's turn your problems and challenges into secure, practical, and easy-to-use software solutions. Email renielgalang.py@gmail.com. WhatsApp / Viber: (+63) 992-515-2549. Mobile: (+63) 975-968-4069. LinkedIn: linkedin.com/in/reniel-galang-tech-engr. Clickable contact links are provided in the surrounding README text.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#07101e"/>
@@ -63,16 +63,29 @@
   <g fill="none" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
     <rect x="48" y="368" width="28" height="21" rx="4"/>
     <path d="m50 371 12 9 12-9"/>
-    <!-- Telephone handset. -->
-    <path transform="translate(-272 252)" d="M726 108h6l4 9-5 4q4 8 12 12l4-5 9 4v6q0 5-5 5c-17-1-30-14-30-30q0-5 5-5Z"/>
+    <!-- Messaging bubble for the shared WhatsApp / Viber number. -->
+    <path d="M365 366h18q6 0 6 6v12q0 6-6 6h-11l-9 6v-8q-4-2-4-6v-10q0-6 6-6Z"/>
+    <path d="M366 375h16m-16 7h10"/>
+    <!-- Separate mobile number. -->
+    <rect x="632" y="365" width="20" height="31" rx="4"/>
+    <path d="M639 370h6m-5 20h4"/>
     <!-- LinkedIn mark. -->
-    <rect x="808" y="364" width="28" height="28" rx="4"/>
-    <path d="M815 376v9m7 0v-9m0 4q0-5 5-4 3 0 3 4v5"/>
-    <circle cx="815" cy="371" r="1"/>
+    <rect x="904" y="364" width="28" height="28" rx="4"/>
+    <path d="M911 376v9m7 0v-9m0 4q0-5 5-4 3 0 3 4v5"/>
+    <circle cx="911" cy="371" r="1"/>
   </g>
   <g font-family="Arial, Helvetica, sans-serif" fill="url(#accent)">
-    <text x="92" y="386" font-size="22">renielgalang.py@gmail.com</text>
-    <text x="500" y="386" font-size="22">(+63) 992-515-2549</text>
-    <text x="852" y="386" font-size="22">in/reniel-galang-tech-engr</text>
+    <g font-size="11" font-weight="700" letter-spacing=".6">
+      <text x="92" y="365">EMAIL</text>
+      <text x="402" y="365">WHATSAPP / VIBER</text>
+      <text x="674" y="365">MOBILE</text>
+      <text x="946" y="365">LINKEDIN</text>
+    </g>
+    <g font-size="18">
+      <text x="92" y="393">renielgalang.py@gmail.com</text>
+      <text x="402" y="393" font-weight="700">(+63) 992-515-2549</text>
+      <text x="674" y="393">(+63) 975-968-4069</text>
+      <text x="946" y="393">in/reniel-galang-tech-engr</text>
+    </g>
   </g>
 </svg>
