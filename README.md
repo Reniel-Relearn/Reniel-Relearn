@@ -7,12 +7,12 @@
 | Area | Technologies and methods |
 | :--- | :--- |
 | **Languages** | Python · Java · C/C++ · JavaScript · TypeScript · SQL |
-| **Frontend & UI Tools** | React · Next.js · Tailwind CSS · Vite · JavaFX · HTML · CSS |
+| **Frontend & UI Tools** | React · Next.js · Astro · Tailwind CSS · Vite · JavaFX · HTML · CSS |
 | **Backend & Databases** | Supabase · PostgreSQL · MySQL · Firebase · Pinecone · Prisma ORM · REST APIs · JDBC |
 | **AI Platforms & Runtimes** | Microsoft Foundry · ElevenLabs Agents · D-ID Studio · GroqCloud · Ollama |
 | **AI Integration & Automation** | Knowledge Bases · System Prompts · Whisper · Speech-to-text · Text-to-speech · n8n |
 | **Testing & Security** | Playwright · Vitest · pytest · Supabase Row Level Security · Cloudflare Turnstile · WAF |
-| **Development & Deployment Tools** | Git · GitHub · Docker · Vercel · OpenAI Codex · Claude Code |
+| **Development & Deployment Tools** | Git · GitHub · GitHub Actions · Docker · Vercel · Cloudflare Workers · OpenAI Codex · Claude Code |
 | **Embedded & IoT** | Raspberry Pi · Arduino · ESP32-S3 · MQTT · BLE · Wi-Fi |
 | **Firmware & Interfaces** | Finite-state machines · GPIO · UART · I²C · SPI · NFC · GPS |
 | **Computer Vision** | OpenCV · YOLOv8 |
@@ -29,15 +29,15 @@
 - **My contribution:** Defined requirements, guided AI-assisted implementation, configured authentication and database access policies, integrated Turnstile, and manually tested workflows.
 - **Result:** Deployed a mobile-first staging prototype with calorie calculations, accounts, and food logs; conducted usability validation with **three users**.
 
-### 02 / EZ Kyosk — Self-Ordering Kiosk
+### 02 / Ez Kyosk — Product Website & Technical SEO
 
-`React` `JavaScript` `Vite` `Vitest` `Playwright`
+`Astro / TypeScript` `Playwright` `GitHub Actions / Pages` `Cloudflare Workers / Turnstile` `Brevo`
 
-[Live web prototype](https://reniel-relearn.github.io/EZ-Kyosk/) · [Repository](https://github.com/Reniel-Relearn/EZ-Kyosk)
+[Official website](https://www.ezkyosk.com/) · [Repository](https://github.com/Reniel-Relearn/Ez-Kyosk-SEO)
 
-- **Problem:** Give cafés, bakeries, and restaurants a focused self-ordering experience.
-- **My contribution:** Defined architecture, customer journeys, technology choices, deployment requirements, and acceptance criteria; coordinated AI-assisted implementation and manually tested ordering.
-- **Result:** Helped deliver a functional prototype in **one day** and identified **two defects** that were fixed. POS hardware and payment-gateway integration remain pending.
+- **Problem:** Give businesses clear product information and a spam-protected way to request kiosk demos and quotations.
+- **My contribution:** Built a **seven-page** responsive website through Codex-assisted development; implemented SEO metadata, canonical URLs, and JSON-LD structured data, automated custom-domain deployment, and integrated Turnstile-protected inquiries through Cloudflare Workers and Brevo.
+- **Result:** Published to a custom HTTPS domain; validated updates through **72 unit/regression tests** with mocked external services and **84 responsive layout/theme checks across six pages**.
 
 ### 03 / AFCS — Automated Fare Collection System
 
@@ -68,6 +68,7 @@
 2. [AI Audio Threat Detector](https://github.com/Reniel-Relearn/ai-audio-threat-detector) — Bilingual transcription with faster-whisper and local analysis with Ollama; Pydantic validates structured results for human review.
 3. [Life Creation](https://github.com/Reniel-Relearn/life-creation) — Python survival game.
 4. [CEO KPI Dashboard](https://github.com/Reniel-Relearn/ai-kpi-dashboards-showcase) — Executive analytics prototype with a grounded chatbot; Vercel AI SDK handles model integration, Zod defines AI-tool input schemas, and Prisma handles database access.
+5. [EZ Kyosk Ordering Prototype](https://reniel-relearn.github.io/EZ-Kyosk/) · [Repository](https://github.com/Reniel-Relearn/EZ-Kyosk) — Defined architecture and acceptance criteria and coordinated AI-assisted React/Vite development; helped deliver a prototype in **one day** and identified **two defects** that were fixed. POS hardware and payment-gateway integration remain pending.
 
 **Embedded Systems & IoT**
 
